@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akash Shah robotics</title>
+<meta name="claude:search" content="Personal CV website for Akash Shah, a mechatronics and robotics student. Tap anywhere to drop gears, bolts, bearings and chips that fall, collide and bounce off the letters of the name. Robot arms drawn in ASCII characters move behind the text and follow the pointer. Cobalt blue ground, white type, one orange band. Portfolio, resume, physics toy.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Saira:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="ascii" aria-hidden="true"></canvas>
+
+<header class="band" id="top"><div class="in" style="width:100%">
+<h1 aria-label="Akash Shah"></h1>
+<p class="lead" id="intro"></p>
+<div class="row">
+<a class="btn main" id="cv" href="https://drive.google.com/file/d/1qBi0B9RPwxRhglvTHcQ4mRJ5Wy_Lf37q/view">Open my CV</a>
+<a class="btn" href="#projects">See projects</a>
+<button class="btn" id="clear" type="button">Clear the floor</button>
+</div>
+<p class="hint">Tap anywhere to drop parts. Tap faster and more fall. With a mouse, you can pick them up and throw them.</p>
+</div></header>
+
+<section class="band" id="wins"><div class="in"></div></section>
+
+<section class="band" id="projects"><div class="in">
+<h2>Projects</h2>
+<article id="feature">
+<div><h3>A robot arm that picks up things it has never seen</h3>
+<p>Most student robot arms pick up an object they already know from a spot they already know. My final-year project is the harder version, on a UR5e arm with two depth cameras.</p>
+<p>I built the Python app for the cameras, calibration and grasp detection, and a MuJoCo simulation of the whole robot cell. I test there first, then on the real arm. The final goal is picking objects off a moving conveyor.</p></div>
+<ol><li><b>See</b>The cameras read the shape of the object.</li><li><b>Choose</b>The software picks where to grab and which way to turn the gripper.</li><li><b>Hold</b>Force sensing keeps the grip firm without crushing it.</li></ol>
+</article>
+<div id="list"></div>
+</div></section>
+
+<section class="band" id="about"><div class="in">
+<div><h2>What I work with</h2><dl id="skills"></dl></div>
+<div><h2>Where I have been</h2><dl id="history"></dl></div>
+</div></section>
+
+<footer class="band" id="contact" style="padding-bottom:clamp(150px,22vw,240px)"><div class="in">
+<h2>Got something that needs building?</h2>
+<p class="lead" style="margin-top:0">I am looking for graduate roles in robotics, controls and embedded systems from July 2027. British citizen, happy to relocate.</p>
+<div class="row">
+<a class="btn main" href="mailto:akashjay222@gmail.com">akashjay222@gmail.com</a>
+<a class="btn" href="https://linkedin.com/in/akash-shah-b419b62b7">LinkedIn</a>
+<a class="btn" href="https://github.com/Akash-Shah-Web">GitHub</a>
+</div></div></footer>
+
+<canvas id="parts" aria-hidden="true"></canvas>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+<script src="content.js"></script>
+<script src="effects.js"></script>
+</body>
+</html>

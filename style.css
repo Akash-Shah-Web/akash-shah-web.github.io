@@ -1,0 +1,52 @@
+/* To change the colours, edit the four values on the first line. */
+/* Colours, text and buttons */
+:root{color-scheme:dark;--bg:#1b36c4;--ink:#fff;--hot:#ff6a3d;--dark:#0c1645}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;background:var(--bg);color:var(--ink);font:18px/1.55 Saira,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(36px,5vw,52px);margin-bottom:28px}
+h3{font-size:30px}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.band{position:relative;z-index:1;padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+#top,#projects,#contact{text-shadow:0 0 5px var(--bg),0 0 5px var(--bg),0 0 9px var(--bg),0 0 9px var(--bg)}.btn{text-shadow:none}
+#ascii{position:fixed;inset:0;z-index:0;pointer-events:none}
+#parts{position:fixed;inset:0;z-index:5;pointer-events:none}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid #fff;border-radius:6px;background:var(--bg);color:#fff;font:700 18px Saira,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover,.btn.main{background:#fff;color:var(--dark)}
+.btn.main:hover{background:var(--hot);border-color:var(--hot)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Top of the page */
+#top{min-height:100svh;display:flex;align-items:center}
+h1{font-size:clamp(84px,17vw,216px);font-weight:800;line-height:.86;margin-left:-.03em;user-select:none}
+h1 span{display:inline-block}h1 b{display:block;font-weight:800}
+.lead{font-size:clamp(20px,2.4vw,27px);line-height:1.4;max-width:31em;margin:30px 0;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hint{margin-top:26px;font-weight:600}
+
+/* Orange wins band */
+#wins{background:var(--hot);color:#1a0903}
+#wins .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:44px}
+#wins strong{display:block;font:800 clamp(72px,10vw,124px)/.9 "Saira Condensed","Arial Narrow",sans-serif;margin-bottom:14px}
+#wins h2{font-size:34px;margin-bottom:10px}
+
+/* Projects */
+#feature{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-bottom:64px}
+#feature h3{font-size:clamp(34px,4.4vw,50px);margin-bottom:16px}
+#feature p+p{margin-top:14px}
+#feature ol{list-style:none;margin:0;padding:0}
+#feature li{padding:14px 0;border-top:2px solid #fff}
+#feature li b{display:block;font-size:21px}
+#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:44px 48px}
+#list strong{display:block;font:800 46px/1 "Saira Condensed","Arial Narrow",sans-serif;margin-bottom:8px}
+#list h3{margin-bottom:8px}
+@media(max-width:760px){#feature{grid-template-columns:minmax(0,1fr)}}
+
+/* Skills and education */
+#about{background:#fff;color:var(--dark)}
+#about .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:52px}
+#about dl{margin:0}#about dt{font-weight:700;font-size:20px}#about dd{margin:0 0 20px}
+#about :focus-visible{outline-color:var(--dark)}
